@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //print 1-10 numbers - 1 2 3 4 5 6 7 8 9 10
+    for(let i=1; i<=10; i++){
+        console.log(i)
+    }
+
+    //print 10-1 reverse
+    for(let a=10; a>0; a--){
+        console.log(a)
+    }
+
+    //print 1 to 20 only even numbers
+    const evenNum = []
+    for(let i=1; i<=20; i++){
+        if(i%2 === 0){
+            evenNum.push(i)
+        }
+    }
+    console.log(evenNum)
+
+    //print 1 to 20 only odd numbers
+    const oddNumber = []
+    for(let i=1; i<=20;i++){
+        if(i%2 !== 0){
+           oddNumber.push(i) 
+        }
+    }
+    console.log(oddNumber)
+
+    //calculate the sum of 1-10
+    
+    let sum = 0;
+    for(let i=1; i<=10; i++){
+       sum = sum+i
+       //sum += i;
+    }
+    console.log(sum);
+    
+    //sum of all even numbers
+
+    let evenSum = 0;    
+    for(let i=1; i<=10; i++){
+        if(i%2 === 0){
+            evenSum = evenSum+i
+        }
+    }
+    console.log(evenSum);    
+
+    //New tric to sum of 1-100
+    let n = 100;
+    let sumofAll = n*(n+1)/2;
+    console.log(sumofAll)
+
+
+    //claculate the sum of the all odd numbers between 1-100
+    let oodsum = 0;
+    const oddNumbers = []
+    for(let i=1;i<=100;i++){
+        if(i%2 !== 0){
+           oodsum = oodsum + i 
+        }
+    }
+    console.log(oodsum)    
+    </script>
+
+    
+</html>

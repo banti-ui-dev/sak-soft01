@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const arr = [2, 5, 7, 2, 9, 5, 10, 7];
+    //Remove Duplicate without Set
+    // 0 1 2 3 4 5 6  7 
+    // 2 5 7 2 9 5 10 7
+    const unique = [];
+    for(let i=0; i<arr.length;i++){
+        if(!unique.includes(arr[i])){
+            unique.push(arr[i])
+        }
+    }
+    console.log(unique);
+
+    // Frequency Count (New Array)
+    const numbers = [4, 6, 4, 8, 10, 6, 4, 12];
+    let freq = {};
+    for(let i=0;i<numbers.length;i++){
+        const num = numbers[i]
+        if(freq[num]){
+            freq[num]++
+        }else{
+            freq[num] = 1
+        }        
+    }
+    console.log(freq);
+
+    //Reverse Array (Without reverse())
+    const data = [11, 22, 33, 44, 55];
+    const revercedata = [];
+    for(let i=data.length-1; i>=0; i--){
+        revercedata.push(data[i])
+    }
+    console.log(revercedata);
+
+    //Reverse with half loop run Swap method
+    let lastIndex = data.length-1
+    for(let i=0; i<data.length/2; i++){
+        let temp = data[i];        
+        data[i] = data[lastIndex-i];
+        data[lastIndex-i] = temp;
+    }
+    console.log(data)
+
+    //Find second largest number in array
+    let largest = -Infinity
+    let seclargest = -Infinity
+    for(let i=0;i<data.length;i++){
+        if(data[i] > largest){
+            seclargest = largest;
+            largest = data[i]
+        }else if(data[i]>seclargest && data[i]<largest){
+            seclargest = data[i]
+        }
+    }
+    console.log("Largest Number", largest, "and Second Largest Number", seclargest);
+    
+</script>
+</html>
