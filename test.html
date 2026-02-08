@@ -49,6 +49,25 @@ for(let i=0;i<nums.length;i++){
 console.log(uniq);
 console.log(uniq.sort((a,b) => a-b));
 
+
+
+
+const data = "My name is Banti Kumar";
+let word = data.split(" ");
+let result = [];
+for(let i=word.length-1;i>=0;i--){
+    result.push(word[i])
+}
+console.log("Reverce my details :",result.join(" "));
+
+
+
+
+
+
+
+
+
 const str = ["Sonar", "Banti"];
 //reverce this and the reversed first letter should be uppercase
 const reversorder = [];
@@ -59,6 +78,12 @@ const item = reversorder.join('')
 console.log(item)
 const final = item[0].toUpperCase()+item.slice(1).toLowerCase() // .slice(1) means take index 1 to last index 
 console.log(final);
+
+
+
+
+
+
 const details = [
     {name : "Banti" , age: 30},
     {name : "sohan" , age: 25},
